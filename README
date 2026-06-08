@@ -21,3 +21,12 @@ following a structured 5-step workflow: Load, Inspect, Clean, Review, Export.
 
 ## Dataset
 Synthetic employee dataset: 1020 rows × 12 columns (raw) → 1020 rows × 13 columns (cleaned)
+
+## Project Source
+This project is part of the [roadmap.sh Data Analyst path](https://roadmap.sh/projects/clean-csv).
+
+## How to Run
+1. Clone the repository
+2. Install dependencies: `pip install pandas numpy jupyter`
+3. Open the notebook: `jupyter notebook clean_employee_dataset.ipynb`
+4. Run all cells from top to bottom
